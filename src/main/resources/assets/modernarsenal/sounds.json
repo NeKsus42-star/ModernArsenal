@@ -1,0 +1,27 @@
+{
+  "spark": {
+    "sounds": [
+      "modernarsenal:spark"
+    ]
+  },
+  "lumen": {
+    "sounds": [
+      "modernarsenal:lumen"
+    ]
+  },
+  "storm": {
+    "sounds": [
+      "modernarsenal:storm"
+    ]
+  },
+  "reload": {
+    "sounds": [
+      "modernarsenal:reload"
+    ]
+  },
+  "dry": {
+    "sounds": [
+      "modernarsenal:dry"
+    ]
+  }
+}
