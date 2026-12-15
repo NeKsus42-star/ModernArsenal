@@ -57,6 +57,7 @@ for index, (locale, reload, category, label, empty) in enumerate(langs):
     lines = [f'modernarsenal.key.reload={reload}', f'modernarsenal.keys={category}',
              f'modernarsenal.reloading={label}', f'modernarsenal.no_ammo={empty}']
     lines += [f'item.modernarsenal.{key}.name={data[index]}' for key,data in items.items()]
+    lines.append('item.modernarsenal.pink_apple.name=' + ('Pink Apple', 'Розовое яблоко')[index])
     write(assets / f'lang/{locale}.lang', '\n'.join(lines)+'\n')
 for name, (_, _, color, art, pattern, count) in items.items():
     write(assets / f'textures/items/{name}.png', png(art,color))
@@ -65,7 +66,7 @@ for name, (_, _, color, art, pattern, count) in items.items():
     used = sorted(set(''.join(pattern)) - {' '})
     js(assets / f'recipes/{name}.json', {'type':'minecraft:crafting_shaped', 'pattern':pattern,
        'key':{k:{'item':'minecraft:'+keys[k]} for k in used},'result':{'item':'modernarsenal:'+name,'count':count}})
-js(root / 'mcmod.info', [{'modid':'modernarsenal','name':'Modern Arsenal','version':'1.0.0',
+js(root / 'mcmod.info', [{'modid':'modernarsenal','name':'Modern Arsenal','version':'1.1.0',
     'mcversion':'1.12.2','description':'Original energy blasters, craftable cells and tactical reloads.'}])
 js(root / 'pack.mcmeta', {'pack':{'pack_format':3,'description':'Modern Arsenal resources'}})
 bank = dict(spark=(.18,600,26,.35), lumen=(.22,420,22,.55), storm=(.32,180,16,.72),

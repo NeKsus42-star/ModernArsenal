@@ -30,7 +30,7 @@ public final class Client extends Common {
     @Mod.EventBusSubscriber(modid = Arsenal.ID, value = Side.CLIENT)
     public static final class Models {
         @SubscribeEvent public static void register(ModelRegistryEvent event) {
-            for (Item item : Arsenal.ITEMS) ModelLoader.setCustomModelResourceLocation(item, 0,
+            for (Item item : Arsenal.ITEMS) if (item != Arsenal.PINK_APPLE) ModelLoader.setCustomModelResourceLocation(item, 0,
                     new ModelResourceLocation(item.getRegistryName(), "inventory"));
         }
     }

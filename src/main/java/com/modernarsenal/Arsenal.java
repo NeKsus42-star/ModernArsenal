@@ -16,7 +16,7 @@ import net.minecraftforge.fml.common.network.NetworkRegistry;
 import net.minecraftforge.fml.common.network.simpleimpl.*;
 import net.minecraftforge.fml.relauncher.Side;
 
-@Mod(modid = Arsenal.ID, name = "Modern Arsenal", version = "1.0.0",
+@Mod(modid = Arsenal.ID, name = "Modern Arsenal", version = "1.1.0",
      acceptedMinecraftVersions = "[1.12.2]", dependencies = "required-after:forge@[14.23.5.2860,)")
 @Mod.EventBusSubscriber(modid = Arsenal.ID)
 public final class Arsenal {
@@ -36,7 +36,8 @@ public final class Arsenal {
     static final Gun SIDEARM = item("spark_sidearm", new Gun(CELLS, SPARK, 8, 8, 22, 30, 5, 1, 2.4f, .8f));
     static final Gun CARBINE = item("lumen_carbine", new Gun(COILS, LUMEN, 16, 5, 32, 46, 6, 1, 1.8f, .62f));
     static final Gun SCATTER = item("storm_scatter", new Gun(COILS, STORM, 5, 18, 38, 22, 9, 5, 5.8f, .76f));
-    static final Item[] ITEMS = {CELLS, COILS, SIDEARM, CARBINE, SCATTER};
+    static final Item PINK_APPLE = item("pink_apple", new PinkApple()).setCreativeTab(net.minecraft.creativetab.CreativeTabs.FOOD);
+    static final Item[] ITEMS = {CELLS, COILS, SIDEARM, CARBINE, SCATTER, PINK_APPLE};
 
     public static ResourceLocation id(String path) { return new ResourceLocation(ID, path); }
 
