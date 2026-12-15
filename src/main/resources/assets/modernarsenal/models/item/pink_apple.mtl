@@ -1,0 +1,12 @@
+newmtl part_0
+Kd 1.0 1.0 1.0
+map_Kd modernarsenal:items/pink_apple_surface
+
+newmtl part_1
+Kd 1.0 1.0 1.0
+map_Kd modernarsenal:items/pink_apple_stem_1
+
+newmtl part_2
+Kd 1.0 1.0 1.0
+map_Kd modernarsenal:items/pink_apple_stem_2
+
